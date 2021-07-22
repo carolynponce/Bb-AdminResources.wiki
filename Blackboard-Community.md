@@ -1,1 +1,0 @@
-[Blackboard Community Site](https://community.blackboard.com/)
